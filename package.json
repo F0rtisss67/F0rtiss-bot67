@@ -1,0 +1,19 @@
+{
+  "name": "voice-buddy-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that speaks your chat messages in voice with a funny voice and sound effects",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "effects": "python3 scripts/make_effects.py"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "google-tts-api": "^2.0.2",
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.1.1"
+  }
+}
